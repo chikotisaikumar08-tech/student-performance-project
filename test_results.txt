@@ -1,0 +1,10 @@
+﻿............                                                             [100%]
+12 passed in 1.03s
+
+Metrics at audit time:
+MAE=2.51043362
+RMSE=3.05606405
+R2=0.86839201
+Prediction NumPy match=True
+Eigenvalue NumPy match=True
+SVD rebuild NumPy match=True

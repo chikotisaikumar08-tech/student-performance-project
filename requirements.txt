@@ -1,0 +1,7 @@
+numpy
+pandas
+streamlit
+plotly
+pytest
+python-docx
+python-pptx
